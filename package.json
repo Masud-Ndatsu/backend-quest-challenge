@@ -1,0 +1,34 @@
+{
+  "name": "backend-quest",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "quest:01": "tsx scripts/quest-01.ts",
+    "quest:02": "tsx scripts/quest-02.ts",
+    "quest:03": "tsx scripts/quest-03.ts",
+    "quest:04": "tsx scripts/quest-04.ts",
+    "quest:all": "npm run quest:01 && npm run quest:02 && npm run quest:03 && npm run quest:04"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@google-cloud/translate": "^9.3.0",
+    "axios": "^1.13.5",
+    "axios-retry": "^4.5.0",
+    "cheerio": "^1.2.0",
+    "dotenv": "^17.3.1",
+    "openai": "^6.22.0",
+    "p-limit": "^7.3.0",
+    "pdf-lib": "^1.17.1",
+    "pdf-parse": "^2.4.5",
+    "puppeteer": "^24.37.4",
+    "tsx": "^4.21.0",
+    "turndown": "^7.2.2"
+  },
+  "devDependencies": {
+    "@types/turndown": "^5.0.6"
+  }
+}
